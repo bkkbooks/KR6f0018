@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6f0018/T/v1
+canonical_location: https://kanripo.org/bkk/KR6f0018/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說三十五佛名禮懺文
+  identifiers:
+    krp: KR6f0018
+    cbeta: T12n0326
+    cbeta_old_id: T12n0326
+    authorityid: CA0002747
+    json_key: T0326
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0326.xml
+    old_id: T12n0326
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0018_000-T.yaml, hash: 'sha256:eedf642c9adbeb65cfe2a6ca2b7b9c2322428b6e1ec1a945d9057c587656ce17'}
+  - {seq: 1, filename: KR6f0018_001-T.yaml, hash: 'sha256:15fca656f97b0a4081ce5b0d796618545290aad1978d6feed009c6c1487c51d8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6f0018_000-T.markers.yaml, hash: 'sha256:cd9d8c91a2adbfa58cb43b3688c97a97b1557b658353b542c3cb25a4fa729504'}
+  - {seq: 1, role: markers, filename: assets/KR6f0018_001-T.markers.yaml, hash: 'sha256:dd62c1c2046bf439354ef5c182ab54ef973238d832d601192f302eafd0a4987a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6f0018_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 712
+  label: '佛說三十五佛名禮懺文一卷出烏波離
+
+    所問經'
+  type: juan
+  level: 1
+hash: sha256:efc086ae6eb4b17db23bc251b4d9c31d1a72f3bb4e820d13a9fd8c0811f18ab7
