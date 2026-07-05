@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6f0018_000.yaml, hash: 'sha256:eedf642c9adbeb65cfe2a6ca2b7b9c2322428b6e1ec1a945d9057c587656ce17'}
-  - {seq: 1, filename: KR6f0018_001.yaml, hash: 'sha256:e06143a791c238045d755d4045d91e6ac1c9c65acd0325b57edfa8a3bb8b6525'}
+  - {seq: 1, filename: KR6f0018_001.yaml, hash: 'sha256:15fca656f97b0a4081ce5b0d796618545290aad1978d6feed009c6c1487c51d8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6f0018_001.markers.yaml, hash: 'sha256:724147167077e2a3bc8adcdb95f5f68f90352ab565c226cc7e4139ed8a7e2811'}
+  - {seq: 0, role: markers, filename: assets/KR6f0018_000.markers.yaml, hash: 'sha256:7083633b2c34385f7b24fd2b0ddf9d57a88d939e0aeadb84f98df67097f9d2ed'}
+  - {seq: 1, role: markers, filename: assets/KR6f0018_001.markers.yaml, hash: 'sha256:bc3ba5f23aef5e8e166f73b9537ae47be669b675cb9d8d9140ddf6a8168137b1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -47,7 +48,4 @@ table_of_contents:
     所問經'
   type: juan
   level: 1
-hash: sha256:1c7a7926a3f6e08cdfab51cabe009edc98c7223bd1df6432ce9a71a790aa3008
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:075c5fe9fbe5b1785c7c8bb9589a5c37ec080345d8e164e37c2f74e5864b4dca
